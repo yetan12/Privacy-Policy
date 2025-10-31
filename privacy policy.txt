@@ -1,1 +1,26 @@
-privacy policy
+Privacy Policy
+
+Last updated: 31.10.25
+
+This app DynaTasks is designed to protect your privacy. It does not collect, store, share, or transmit any personal or non-personal data.
+
+1. Data Storage
+
+All information you enter into the App is stored only on your device.
+No data is uploaded, transmitted, or shared with any server or external service.
+You can delete all stored data at any time by uninstalling the App or clearing its data in your device settings.
+
+2. Permissions
+
+The App does not request any device permissions.
+It operates entirely offline and does not access your contacts, files, camera, microphone, or location.
+
+3. Third-Party Services
+
+The App does not use any third-party tools, SDKs, analytics, or advertising services.
+There are no external servers associated with the App.
+
+4. Changes to This Policy
+
+If this Privacy Policy is ever updated, the new version will be included with a revised “Last updated” date.
+The App will always remain private, offline, and local by design.
